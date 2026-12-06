@@ -14,6 +14,8 @@ Perhaps, in a world without an inherent meaning, learning to see each other as h
 
 We should not impose meaning onto another. There are 4 key areas I think are worth looking into.
 
+If we cannot agree on why we exist, perhaps we can at least agree that nobody should have to suffer simply because their way of existing makes someone else uncomfortable.
+
 ## Culture
 often, when someone is born into a culture, they are expected to carry its customs forward to the next generation. That expectation rests on two quiet assumptions: first, that there will be a next generation, and second, that passing the torch is a duty rather than a choice.
 
