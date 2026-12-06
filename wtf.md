@@ -27,12 +27,16 @@ I am not asking you to abandon your culture. I do not ask you to carry on your c
 
 A culture is only worth preserving because it brings happiness and belonging. If a culture fails to provide any of that, there is very little reason to keep moving on with it.
 
+If a tradition can only survive by forcing people to participate in it, what exactly are we preserving?
+
 ## Religion
 Religion often steps in where culture leaves off, offering absolute answers to life’s biggest questions. While faith brings genuine comfort and community to many, it can feel suffocating when treated as an inherited obligation rather than a personal choice. When honest doubt is framed as disrespect or moral failure, belief stops being a meaningful connection and becomes another script someone is forced to perform just to keep the peace. It offers endless apologies of paradise, but if it truly were the answer, what meaning is all of this for? If a loving, all-powerful deity wants a relationship with humanity, it is puzzling why the evidence for their existence is so ambiguous. Reasonable non-belief should not exist if clear truth were accessible to everyone. The existence of extreme, gratuitous suffering, such as childhood illnesses or natural disasters, challenges the idea of a creator who is simultaneously all-knowing, all-powerful, and entirely good. Most people hold the religion of the region and family they were born into. If geographic accident determines which "absolute truth" a person believes, it weakens the claim that any single faith holds universal, objective certainty. 
 
 I am not asking you to throw your religion out or cast hate on anyone's religion at all. Religion is a guiding light for many, a core to their humanity, and an incubator to do good, I do, however, ask that you see past people who do not believe in the same thing you do and that we are all humans in this world. You have a right to believe in something, you have a right to not believe in anything.
 
 You don't need to convince someone that their religion is meaningless. You only need them to recognize that their beliefs do not automatically give them authority over someone else's life.
+
+If someone born in one country is overwhelmingly likely to follow one religion, while someone born elsewhere is likely to follow another, how much of what we call certainty is actually inherited?
 
 ## Children
 Few expectations carry as much silent pressure as the assumption that everyone will eventually have children. For many parents, continuing the family line is seen as the ultimate proof of gratitude and responsibility. Yet bringing a new life into the world is one of the heaviest choices a person can make. Opting out is not a rejection of family; it is an honest acknowledgment that creating a life should come from genuine readiness, not social duty or the fear of letting traditions end.
