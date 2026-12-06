@@ -12,6 +12,8 @@ We do not need to agree on what makes life worth living. We only need to underst
 
 Perhaps, in a world without an inherent meaning, learning to see each other as human beings is meaning enough.
 
+We should not impose meaning onto another. There are 4 key areas I think are worth looking into.
+
 ## Culture
 often, when someone is born into a culture, they are expected to carry its customs forward to the next generation. That expectation rests on two quiet assumptions: first, that there will be a next generation, and second, that passing the torch is a duty rather than a choice.
 
